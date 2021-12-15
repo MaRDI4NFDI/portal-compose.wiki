@@ -9,9 +9,9 @@ Caching and docker-compose don't play well together. [See workaround](https://gi
 ### Secrets
 Where to store the [secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets)? Are environment secrets really the best place?
 
-Currently, these secrets are stored in the "test" GitHub [environment](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment) of the project.
+Currently, using docker-compose, these secrets are stored in the "test" GitHub [environment](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment) of the project. The "test" environment is referenced in .github/workflows/main.yml
 
-The "test" environment is referenced in .github/workflows/main.yml
+Do docker swarm or kubernetes provide a better alternative for handling secrets? Without overstretching the use case?
 
 ### External runner?
 Perhaps setup an external runner (and use a Linux container like on the server instead of Ubuntu).
